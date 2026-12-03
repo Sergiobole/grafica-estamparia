@@ -49,9 +49,30 @@
       </nav>
 
       <div class="navbar__actions">
-        <a href="https://wa.me/5511999999999?text=Ol%C3%A1!%20Gostaria%20de%20solicitar%20um%20or%C3%A7amento%20com%20a%20Croma%20%26%20Trama." target="_blank" rel="noopener noreferrer" class="btn btn--ghost btn--sm">
-          WhatsApp
-        </a>
+        <details class="layouts-dropdown" id="layoutsDropdown">
+          <summary class="btn btn--outline btn--sm layouts-dropdown__btn">
+            Outros Layouts
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg>
+          </summary>
+          <div class="layouts-dropdown__menu" role="menu">
+            <a href="./" class="is-current" role="menuitem" aria-current="page">
+              <strong>V1 — Editorial CMYK</strong>
+              <small>Layout atual</small>
+            </a>
+            <a href="v2-dark-studio/" role="menuitem">
+              <strong>V2 — Dark Studio Premium</strong>
+              <small>Obsidian &amp; Neon Print</small>
+            </a>
+            <a href="v3-corporativo/" role="menuitem">
+              <strong>V3 — Corporativo Clean B2B</strong>
+              <small>Conversão rápida PJ</small>
+            </a>
+            <a href="v4-street-bold/" role="menuitem">
+              <strong>V4 — Neo-Brutalist Street</strong>
+              <small>Estamparia autoral &amp; drops</small>
+            </a>
+          </div>
+        </details>
         <a href="#orcamento" class="btn btn--primary btn--sm">
           Simular Orçamento
         </a>
@@ -72,6 +93,14 @@
         <a href="#orcamento">Simulador de Orçamento</a>
         <a href="#faq">Perguntas Frequentes</a>
       </nav>
+      <div class="mobile-menu__versions">
+        <span class="mono-tag">OUTRAS VERSÕES DE LAYOUT</span>
+        <div class="mobile-menu__version-links">
+          <a href="v2-dark-studio/">V2 Dark Studio</a>
+          <a href="v3-corporativo/">V3 Corporativo B2B</a>
+          <a href="v4-street-bold/">V4 Neo-Brutalist Street</a>
+        </div>
+      </div>
       <div class="mobile-menu__actions">
         <a href="#orcamento" class="btn btn--primary btn--full">Simular Orçamento Agora</a>
         <a href="https://wa.me/5511999999999" target="_blank" rel="noopener noreferrer" class="btn btn--outline btn--full">Falar no WhatsApp</a>
@@ -841,6 +870,15 @@
     </svg>
     <span>Orçamento Rápido</span>
   </a>
+
+  <!-- Version Switcher -->
+  <nav class="version-switcher" aria-label="Alternar versão de layout">
+    <span>Layout:</span>
+    <a href="./" class="is-current" aria-current="page">V1 Editorial</a>
+    <a href="v2-dark-studio/">V2 Dark</a>
+    <a href="v3-corporativo/">V3 B2B</a>
+    <a href="v4-street-bold/">V4 Street</a>
+  </nav>
 
   <!-- Toast -->
   <div class="toast" id="toast" role="status" aria-live="polite" hidden></div>

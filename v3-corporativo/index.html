@@ -1,0 +1,349 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Croma &amp; Trama Empresas — Gráfica &amp; Estamparia Corporativa B2B</title>
+  <meta name="description" content="Soluções gráficas, uniformes em DTF e kits onboarding para empresas com emissão de NF-e, aprovação de mockup e prazo garantido.">
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%230F172A'/%3E%3Cpath d='M9 16h14M16 9v14' stroke='%232563EB' stroke-width='3' stroke-linecap='round'/%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <!-- Announcement Bar -->
+  <div class="announce">
+    <div class="container announce__inner">
+      <span>Faturamento PJ com emissão de NF-e • Descontos progressivos para empresas</span>
+      <a href="https://wa.me/5511999999999" target="_blank" rel="noopener noreferrer">Atendimento Comercial →</a>
+    </div>
+  </div>
+
+  <!-- Navbar -->
+  <header class="header">
+    <div class="container header__inner">
+      <a href="#inicio" class="logo">
+        <span class="logo__icon" aria-hidden="true">CT</span>
+        <span>
+          <strong>Croma &amp; Trama</strong>
+          <small>Soluções Corporativas</small>
+        </span>
+      </a>
+
+      <nav class="nav" aria-label="Navegação principal">
+        <a href="#pacotes">Pacotes B2B</a>
+        <a href="#comparativo">Técnicas</a>
+        <a href="#cases">Cases</a>
+        <a href="#duvidas">Dúvidas</a>
+      </nav>
+
+      <div class="header__cta">
+        <a href="https://wa.me/5511999999999" target="_blank" rel="noopener noreferrer" class="btn btn--outline btn--sm">WhatsApp PJ</a>
+        <a href="#inicio" class="btn btn--blue btn--sm">Cotar Agora</a>
+        <button type="button" class="nav-toggle" id="navToggle" aria-label="Abrir menu" aria-expanded="false" aria-controls="navDrawer">☰</button>
+      </div>
+    </div>
+
+    <div class="nav-drawer" id="navDrawer" hidden>
+      <a href="#pacotes">Pacotes B2B</a>
+      <a href="#comparativo">Tabela de Técnicas</a>
+      <a href="#cases">Cases Recentes</a>
+      <a href="#duvidas">Dúvidas Frequentes</a>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero with Inline Above-the-Fold Quote Form -->
+    <section class="hero" id="inicio">
+      <div class="container hero__grid">
+        <div class="hero__copy">
+          <span class="badge-trust">✓ NF-E INCLUSA • APROVAÇÃO DE MOCKUP • PRAZO GARANTIDO</span>
+          <h1>Uniformes, papelaria e brindes corporativos com <span class="text-blue">previsibilidade total.</span></h1>
+          <p>Centralize toda a produção gráfica e de estamparia da sua empresa em um único fornecedor. Padrão de cor consistente entre camisetas, cartões, adesivos e kits onboarding.</p>
+
+          <ul class="benefits">
+            <li><strong>Atendimento consultivo:</strong> revisamos sua arte (PDF/AI/CDR) sem custo extra.</li>
+            <li><strong>Escala flexível:</strong> de 10 uniformes a grandes tiragens para feiras e convenções.</li>
+            <li><strong>Entrega rastreada:</strong> retirada rápida, motoboy ou transportadora nacional.</li>
+          </ul>
+
+          <div class="kpi-strip">
+            <div><strong>99,2%</strong><span>Entregas no prazo</span></div>
+            <div><strong>+4.500</strong><span>Pedidos produzidos</span></div>
+            <div><strong>24h</strong><span>Opção fila expressa</span></div>
+          </div>
+        </div>
+
+        <!-- Inline Quick Quote Box -->
+        <div class="quote-box" id="cotador">
+          <div class="quote-box__head">
+            <div>
+              <strong>Cotador Rápido B2B</strong>
+              <small>Receba uma estimativa imediata por volume</small>
+            </div>
+            <span class="pill-green" id="b2bDiscount">-10% vol.</span>
+          </div>
+
+          <div class="quote-box__body">
+            <div class="field">
+              <label for="b2bProduct">Selecione o produto ou pacote</label>
+              <select id="b2bProduct">
+                <option value="camiseta-dtf">Camisetas / Uniformes Algodão (DTF)</option>
+                <option value="cartao-visita">Cartões de Visita Couchê 300g</option>
+                <option value="caneca-ceramica">Canecas Cerâmica AAA Personalizadas</option>
+                <option value="adesivo-vinil">Adesivos em Vinil Recorte Especial</option>
+                <option value="kit-corporativo">Kit Onboarding (Camiseta + Caneca + Ecobag)</option>
+              </select>
+            </div>
+
+            <div class="field">
+              <div class="field__row">
+                <label for="b2bQty">Quantidade</label>
+                <strong class="mono" id="b2bQtyLabel">25 unidades</strong>
+              </div>
+              <input type="range" id="b2bQty" min="5" max="200" step="5" value="25">
+            </div>
+
+            <div class="checks-row">
+              <label><input type="checkbox" id="b2bExtra"> <span id="b2bExtraText">Frente + Verso</span></label>
+              <label><input type="checkbox" id="b2bExpress"> <span>Entrega Expressa 24h</span></label>
+            </div>
+
+            <div class="quote-result" aria-live="polite">
+              <div>
+                <small>ESTIMATIVA TOTAL (<span id="b2bTime">3–4 dias úteis</span>)</small>
+                <strong id="b2bTotal">R$ 1.100,25</strong>
+              </div>
+              <div class="quote-result__unit">
+                <small>UNITÁRIO</small>
+                <strong id="b2bUnit">R$ 44,01</strong>
+              </div>
+            </div>
+
+            <div class="field-2col">
+              <input type="text" id="b2bName" placeholder="Seu nome / Empresa">
+              <input type="tel" id="b2bPhone" placeholder="WhatsApp comercial">
+            </div>
+
+            <button type="button" class="btn btn--blue btn--lg btn--full" id="b2bSendBtn">Solicitar Proposta no WhatsApp →</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Trust Segments Strip -->
+    <section class="segments">
+      <div class="container segments__inner">
+        <span class="segments__label">ATENDEMOS DIARIAMENTE:</span>
+        <div class="segments__list">
+          <span>Startups &amp; Tech</span>
+          <span>Cafeterias &amp; Food</span>
+          <span>Eventos &amp; Feiras</span>
+          <span>Clínicas &amp; Academias</span>
+          <span>Agências &amp; Marcas</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- Corporate Packages (Pricing Tiers) -->
+    <section class="section" id="pacotes">
+      <div class="container">
+        <div class="section-title">
+          <span class="kicker">PACOTES EMPRESARIAIS</span>
+          <h2>Combos prontos para acelerar o lançamento da sua equipe.</h2>
+          <p>Clique em qualquer pacote para carregar os valores diretamente no cotador acima.</p>
+        </div>
+
+        <div class="plans-grid">
+          <article class="plan-card">
+            <span class="plan-tag">IDEAL PARA COMEÇAR</span>
+            <h3>Pacote Start</h3>
+            <p>Para pequenos negócios e profissionais que precisam de apresentação impecável.</p>
+            <div class="plan-price"><strong>R$ 590</strong><span>estimativa base</span></div>
+            <ul>
+              <li>✓ 10 Camisetas Algodão DTF</li>
+              <li>✓ 500 Cartões de Visita 300g</li>
+              <li>✓ Aprovação de mockup inclusa</li>
+              <li>✓ Entrega em 3 dias úteis</li>
+            </ul>
+            <button type="button" class="btn btn--outline btn--full" data-preset-product="camiseta-dtf" data-preset-qty="10">Cotar Pacote Start</button>
+          </article>
+
+          <article class="plan-card plan-card--featured">
+            <span class="plan-tag plan-tag--blue">MAIS PEDIDO B2B</span>
+            <h3>Pacote Empresa</h3>
+            <p>Padronização completa de uniformes, papelaria e brindes para equipes em crescimento.</p>
+            <div class="plan-price"><strong>R$ 2.150</strong><span>estimativa base</span></div>
+            <ul>
+              <li>✓ 25 Kits Onboarding (Camiseta + Caneca + Ecobag)</li>
+              <li>✓ Desconto de volume aplicado</li>
+              <li>✓ Emissão de NF-e e revisão de arte</li>
+              <li>✓ Prioridade na fila de produção</li>
+            </ul>
+            <button type="button" class="btn btn--blue btn--full" data-preset-product="kit-corporativo" data-preset-qty="25">Cotar Pacote Empresa →</button>
+          </article>
+
+          <article class="plan-card">
+            <span class="plan-tag">GRANDES VOLUMES</span>
+            <h3>Escala &amp; Eventos</h3>
+            <p>Para feiras, convenções, franquias e ações promocionais com alto volume.</p>
+            <div class="plan-price"><strong>Sob medida</strong><span>até -35% por volume</span></div>
+            <ul>
+              <li>✓ 100+ Camisetas ou 1.000+ Impressos</li>
+              <li>✓ Opção Silk Screen ou Offset</li>
+              <li>✓ Embalagem separada por grade/unidade</li>
+              <li>✓ Logística dedicada para todo o Brasil</li>
+            </ul>
+            <button type="button" class="btn btn--outline btn--full" data-preset-product="cartao-visita" data-preset-qty="1000">Simular Grande Volume</button>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Comparison Table -->
+    <section class="section section--slate" id="comparativo">
+      <div class="container">
+        <div class="section-title">
+          <span class="kicker">COMPARATIVO TÉCNICO</span>
+          <h2>Escolha a tecnologia certa em uma olhada.</h2>
+        </div>
+
+        <div class="table-wrap">
+          <table class="comp-table">
+            <thead>
+              <tr>
+                <th>Técnica</th>
+                <th>Indicação Principal</th>
+                <th>Mínimo</th>
+                <th>Durabilidade</th>
+                <th>Acabamento</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td><strong>DTF Têxtil</strong></td>
+                <td>Camisetas coloridas, uniformes e marcas autorais</td>
+                <td>1 unidade</td>
+                <td><span class="pill-green">Alta (+50 lavagens)</span></td>
+                <td>Cores vivas sem limite de cor</td>
+              </tr>
+              <tr>
+                <td><strong>Sublimação HD</strong></td>
+                <td>Canecas de cerâmica, dry-fit e brindes</td>
+                <td>1 unidade</td>
+                <td><span class="pill-green">Permanente</span></td>
+                <td>Toque zero / brilho fotográfico</td>
+              </tr>
+              <tr>
+                <td><strong>Serigrafia (Silk)</strong></td>
+                <td>Grandes tiragens de uniformes e eventos</td>
+                <td>25 unidades</td>
+                <td><span class="pill-green">Muito Alta</span></td>
+                <td>Melhor custo unitário em escala</td>
+              </tr>
+              <tr>
+                <td><strong>Digital &amp; Offset</strong></td>
+                <td>Cartões 300g, folders, adesivos e rótulos</td>
+                <td>50 unidades</td>
+                <td><span class="pill-green">Alta c/ laminação</span></td>
+                <td>Nitidez 300 DPI + recorte especial</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <!-- Clean Cases Grid -->
+    <section class="section" id="cases">
+      <div class="container">
+        <div class="section-title">
+          <span class="kicker">CASES CORPORATIVOS</span>
+          <h2>Padrão visual consistente em cada ponto de contato.</h2>
+        </div>
+
+        <div class="cases-grid">
+          <article class="case-card">
+            <img src="../assets/images/estamparia-dtf.jpg" alt="Uniformes e camisetas em DTF" loading="lazy">
+            <div class="case-card__body">
+              <span class="kicker">ESTAMPARIA • 120 UN</span>
+              <h3>Linha de Uniformes &amp; Merch</h3>
+              <p>Algodão 30.1 penteado com calibração de cor Pantone/CMYK e grade completa.</p>
+            </div>
+          </article>
+
+          <article class="case-card">
+            <img src="../assets/images/papelaria-grafica.jpg" alt="Papelaria corporativa completa" loading="lazy">
+            <div class="case-card__body">
+              <span class="kicker">PAPELARIA • 1.000 UN</span>
+              <h3>Kit Institucional &amp; PDV</h3>
+              <p>Cartões couchê 300g fosco, folders e adesivos em vinil para lacre de embalagens.</p>
+            </div>
+          </article>
+
+          <article class="case-card">
+            <img src="../assets/images/brindes-canecas.jpg" alt="Kits de boas-vindas corporativos" loading="lazy">
+            <div class="case-card__body">
+              <span class="kicker">ONBOARDING • 80 KITS</span>
+              <h3>Kits de Boas-Vindas PJ</h3>
+              <p>Caneca cerâmica AAA, ecobag reforçada e copo térmico entregues prontos para o RH.</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 2-Column Scannable FAQ -->
+    <section class="section section--slate" id="duvidas">
+      <div class="container">
+        <div class="section-title">
+          <span class="kicker">DÚVIDAS FREQUENTES</span>
+          <h2>Transparência antes de fechar seu pedido.</h2>
+        </div>
+
+        <div class="faq-grid">
+          <div class="faq-card">
+            <h3>Vocês emitem Nota Fiscal (NF-e) para empresas?</h3>
+            <p>Sim. Emitimos NF-e para todos os pedidos corporativos, com opções de pagamento via PIX, cartão ou boleto faturado sob análise.</p>
+          </div>
+          <div class="faq-card">
+            <h3>Qual formato de arquivo devo enviar?</h3>
+            <p>PDF/X-1a, Illustrator (.ai), CorelDRAW (.cdr), SVG ou PNG em 300 DPI. Nossa pré-impressão revisa o arquivo antes da produção.</p>
+          </div>
+          <div class="faq-card">
+            <h3>Aprovo o mockup antes de imprimir?</h3>
+            <p>Sempre. Enviamos o mockup digital com proporções reais de estampa e cores. Nada vai para a máquina sem sua confirmação.</p>
+          </div>
+          <div class="faq-card">
+            <h3>Qual o prazo para entregas urgentes?</h3>
+            <p>Nosso prazo padrão é de 2 a 4 dias úteis. Para feiras e eventos com urgência, oferecemos produção expressa em 24h úteis.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer__inner">
+      <div>
+        <strong>Croma &amp; Trama — Soluções Corporativas</strong>
+        <p>Rua das Artes Gráficas, 240 • Seg–Sex 08h30 às 18h00 • contato@cromaetrama.com.br</p>
+      </div>
+      <span class="mono">VERSÃO 03 • CORPORATIVO CLEAN B2B</span>
+    </div>
+  </footer>
+
+  <!-- Version Switcher -->
+  <nav class="version-switcher" aria-label="Alternar versão de layout">
+    <span>Layout:</span>
+    <a href="../">V1 Editorial</a>
+    <a href="../v2-dark-studio/">V2 Dark</a>
+    <a href="./" class="is-current" aria-current="page">V3 B2B</a>
+    <a href="../v4-street-bold/">V4 Street</a>
+  </nav>
+
+  <div class="toast" id="toast" role="status" hidden></div>
+  <script src="js/main.js" defer></script>
+</body>
+</html>

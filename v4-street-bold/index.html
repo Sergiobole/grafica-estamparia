@@ -1,0 +1,279 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CROMA &amp; TRAMA — Estamparia Autoral &amp; Gráfica Street</title>
+  <meta name="description" content="Versão Neo-Brutalist Streetwear da Croma & Trama: drops de camisetas em DTF, adesivos em vinil, zines e brindes para marcas independentes e eventos.">
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%23FFE600' stroke='%23111' stroke-width='3'/%3E%3Ctext x='50%25' y='64%25' text-anchor='middle' font-family='sans-serif' font-weight='900' font-size='15' fill='%23111'%3ECT%3C/text%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@500;700&family=Space+Grotesk:wght@500;700&family=Syne:wght@700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <!-- Bold Navbar -->
+  <header class="bar">
+    <div class="container bar__inner">
+      <a href="#topo" class="brand-box">CROMA &amp; TRAMA<span>//LAB</span></a>
+
+      <nav class="bar__nav" aria-label="Navegação principal">
+        <a href="#catalogo">Catálogo</a>
+        <a href="#fluxo">Como Rola</a>
+        <a href="#drop">Simular Drop</a>
+      </nav>
+
+      <div class="bar__right">
+        <a href="#drop" class="btn-brutal btn-brutal--yellow">FAZER ORÇAMENTO</a>
+        <button type="button" class="btn-brutal btn-brutal--white menu-btn" id="menuBtn" aria-label="Abrir menu" aria-expanded="false" aria-controls="mobNav">MENU</button>
+      </div>
+    </div>
+
+    <div class="mob-nav" id="mobNav" hidden>
+      <a href="#catalogo">Catálogo</a>
+      <a href="#fluxo">Como Rola</a>
+      <a href="#drop">Simular Drop</a>
+    </div>
+  </header>
+
+  <main>
+    <!-- Poster Hero -->
+    <section class="hero" id="topo">
+      <div class="container hero__grid">
+        <div class="hero__left">
+          <div class="stickers">
+            <span class="sticker sticker--yellow">SEM MÍNIMO EM DTF!</span>
+            <span class="sticker sticker--pink">300 DPI CMYK</span>
+          </div>
+
+          <h1>TIRE SUA MARCA DA TELA COM <mark>ESTAMPA DE RESPEITO.</mark></h1>
+
+          <p>Estamparia DTF, serigrafia, adesivos em vinil e papelaria fora do óbvio para marcas autorais, bandas, festivais e negócios criativos.</p>
+
+          <div class="hero__btns">
+            <a href="#drop" class="btn-brutal btn-brutal--pink btn-brutal--lg">MONTAR MEU DROP →</a>
+            <a href="#catalogo" class="btn-brutal btn-brutal--white btn-brutal--lg">VER CATÁLOGO</a>
+          </div>
+        </div>
+
+        <div class="hero__right">
+          <div class="poster-card">
+            <span class="poster-card__stamp">MOCKUP INCLUSO ★</span>
+            <img src="../assets/images/estamparia-dtf.jpg" alt="Camisetas streetwear estampadas em DTF pela Croma & Trama" width="760" height="700">
+            <div class="poster-card__caption">
+              <strong>ALGODÃO 30.1 PENTEADO • DTF PRO</strong>
+              <span>ENTREGA 24H–48H</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Acid Yellow Marquee -->
+    <div class="marquee" aria-hidden="true">
+      <div class="marquee__inner">
+        <span>★ DTF SEM LIMITE DE CORES</span>
+        <span>★ ADESIVOS VINIL RECORTE</span>
+        <span>★ CARTÕES COUCHÊ 300G</span>
+        <span>★ CANECAS &amp; ECOBAGS</span>
+        <span>★ APROVAÇÃO DE MOCKUP</span>
+        <span>★ DTF SEM LIMITE DE CORES</span>
+        <span>★ ADESIVOS VINIL RECORTE</span>
+        <span>★ CARTÕES COUCHÊ 300G</span>
+        <span>★ CANECAS &amp; ECOBAGS</span>
+        <span>★ APROVAÇÃO DE MOCKUP</span>
+      </div>
+    </div>
+
+    <!-- Lookbook Catalog with Price Tags -->
+    <section class="section" id="catalogo">
+      <div class="container">
+        <div class="head-row">
+          <div>
+            <span class="mono-pill">01 / CATÁLOGO</span>
+            <h2>ESCOLHA O FORMATO DO SEU PROJETO.</h2>
+          </div>
+          <div class="filters" role="group" aria-label="Filtrar catálogo">
+            <button type="button" class="filter-btn is-active" data-cat="all">TUDO</button>
+            <button type="button" class="filter-btn" data-cat="vestuario">VESTUÁRIO</button>
+            <button type="button" class="filter-btn" data-cat="grafica">GRÁFICA</button>
+            <button type="button" class="filter-btn" data-cat="brindes">BRINDES</button>
+          </div>
+        </div>
+
+        <div class="catalog-grid">
+          <article class="cat-card" data-cat="vestuario">
+            <div class="cat-card__img">
+              <img src="../assets/images/estamparia-dtf.jpg" alt="Camisetas DTF Streetwear" loading="lazy">
+              <span class="price-tag tag-yellow">A PARTIR DE R$ 37,16</span>
+            </div>
+            <div class="cat-card__body">
+              <h3>Camiseta Heavy / 30.1 DTF</h3>
+              <p>Cores vivas em malha clara ou preta, sem tela de silk e com alta elasticidade.</p>
+              <button type="button" class="btn-brutal btn-brutal--white btn-brutal--full" data-pick="camiseta-dtf">SIMULAR CAMISETA →</button>
+            </div>
+          </article>
+
+          <article class="cat-card" data-cat="grafica">
+            <div class="cat-card__img">
+              <img src="../assets/images/papelaria-grafica.jpg" alt="Papelaria e cartões de visita" loading="lazy">
+              <span class="price-tag tag-pink">CENTO R$ 59,00</span>
+            </div>
+            <div class="cat-card__body">
+              <h3>Cartões 300g &amp; Stickers</h3>
+              <p>Papelaria grossa com laminação fosca + adesivos em vinil à prova d’água.</p>
+              <button type="button" class="btn-brutal btn-brutal--white btn-brutal--full" data-pick="cartao-visita">SIMULAR IMPRESSOS →</button>
+            </div>
+          </article>
+
+          <article class="cat-card" data-cat="brindes">
+            <div class="cat-card__img">
+              <img src="../assets/images/brindes-canecas.jpg" alt="Kits de brindes e canecas" loading="lazy">
+              <span class="price-tag tag-blue">A PARTIR DE R$ 23,04</span>
+            </div>
+            <div class="cat-card__body">
+              <h3>Canecas, Ecobags &amp; Packs</h3>
+              <p>Sublimação HD 360° e kits personalizados para lançamentos, shows e eventos.</p>
+              <button type="button" class="btn-brutal btn-brutal--white btn-brutal--full" data-pick="caneca-ceramica">SIMULAR BRINDES →</button>
+            </div>
+          </article>
+
+          <article class="cat-card" data-cat="grafica">
+            <div class="cat-card__img">
+              <img src="../assets/images/hero-studio.jpg" alt="Pack completo de lançamento" loading="lazy">
+              <span class="price-tag tag-mint">PACK COMPLETO</span>
+            </div>
+            <div class="cat-card__body">
+              <h3>Pack de Lançamento</h3>
+              <p>Camiseta + Caneca + Ecobag com a mesma calibração de cor para impressionar.</p>
+              <button type="button" class="btn-brutal btn-brutal--white btn-brutal--full" data-pick="kit-corporativo">SIMULAR PACK →</button>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Color-Blocked Process -->
+    <section class="section section--blocks" id="fluxo">
+      <div class="container">
+        <span class="mono-pill">02 / COMO ROLA</span>
+        <h2 class="blocks-title">ZERO ENROLAÇÃO. DO ARQUIVO À PRENSA.</h2>
+
+        <div class="color-blocks">
+          <div class="cblock cblock--yellow">
+            <span>01</span>
+            <h3>MONTE O ORÇAMENTO</h3>
+            <p>Escolha o item, cor base e volume aqui embaixo com desconto na hora.</p>
+          </div>
+          <div class="cblock cblock--pink">
+            <span>02</span>
+            <h3>MANDE SUA ARTE</h3>
+            <p>PDF, AI, CDR ou PNG 300 DPI. Se precisar ajustar, nosso lab resolve.</p>
+          </div>
+          <div class="cblock cblock--blue">
+            <span>03</span>
+            <h3>APROVE O MOCKUP</h3>
+            <p>Você vê a prévia realista antes da prensa esquentar. Zero surpresa.</p>
+          </div>
+          <div class="cblock cblock--white">
+            <span>04</span>
+            <h3>PRODUÇÃO &amp; ENVIO</h3>
+            <p>Qualidade revisada peça a peça e envio rápido para todo o Brasil.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Brutalist Drop Simulator with Color Swatch Picker -->
+    <section class="section" id="drop">
+      <div class="container">
+        <span class="mono-pill">03 / SIMULADOR DE DROP</span>
+        <h2 class="blocks-title">MONTE SEU PEDIDO &amp; VEJA O PREÇO NA HORA.</h2>
+
+        <div class="drop-grid">
+          <div class="drop-panel">
+            <div class="drop-field">
+              <label>1. PRODUTO</label>
+              <div class="btn-group" id="dropProducts">
+                <button type="button" class="opt-btn is-active" data-p="camiseta-dtf">Camiseta DTF</button>
+                <button type="button" class="opt-btn" data-p="cartao-visita">Cartão 300g</button>
+                <button type="button" class="opt-btn" data-p="caneca-ceramica">Caneca AAA</button>
+                <button type="button" class="opt-btn" data-p="adesivo-vinil">Adesivo Vinil</button>
+                <button type="button" class="opt-btn" data-p="kit-corporativo">Pack 3 Itens</button>
+              </div>
+            </div>
+
+            <div class="drop-field">
+              <div class="drop-row">
+                <label for="dropQty">2. QUANTIDADE: <strong id="dropQtyText">25</strong> <span id="dropUnitText">unidades</span></label>
+                <span class="badge-disc" id="dropDisc">-10% OFF</span>
+              </div>
+              <input type="range" id="dropQty" min="5" max="200" step="5" value="25">
+            </div>
+
+            <div class="drop-field">
+              <label>3. COR BASE / TEMA DO PROJETO: <strong id="swatchName">Preto Carvão</strong></label>
+              <div class="swatches" id="swatchGroup">
+                <button type="button" class="swatch is-active" data-color="Preto Carvão" style="background:#18181B" aria-label="Preto Carvão"></button>
+                <button type="button" class="swatch" data-color="Off-White" style="background:#FAF7F0" aria-label="Off-White"></button>
+                <button type="button" class="swatch" data-color="Areia Stone" style="background:#D6CFC2" aria-label="Areia Stone"></button>
+                <button type="button" class="swatch" data-color="Azul Cobalto" style="background:#0057FF" aria-label="Azul Cobalto"></button>
+                <button type="button" class="swatch" data-color="Rosa Choque" style="background:#FF2E88" aria-label="Rosa Choque"></button>
+              </div>
+            </div>
+
+            <div class="drop-field">
+              <label>4. TURBINAR PEDIDO</label>
+              <div class="check-stack">
+                <label class="brutal-check"><input type="checkbox" id="dExtra"> <span id="dExtraLabel">Estampa Frente + Verso (+R$ 12/un)</span></label>
+                <label class="brutal-check"><input type="checkbox" id="dFast"> <span>Fila Expressa 24h (+18%)</span></label>
+              </div>
+            </div>
+          </div>
+
+          <aside class="ticket-brutal" aria-live="polite">
+            <div class="ticket-brutal__top">
+              <span>TICKET DO DROP</span>
+              <span class="swatch-preview" id="ticketSwatch" style="background:#18181B"></span>
+            </div>
+
+            <h3 id="tProd">Camiseta Algodão 30.1 (DTF)</h3>
+            <ul class="ticket-lines">
+              <li><span>Cor / Base</span><strong id="tColor">Preto Carvão</strong></li>
+              <li><span>Quantidade</span><strong id="tQty">25 unidades</strong></li>
+              <li><span>Unitário</span><strong id="tUnit">R$ 44,01</strong></li>
+              <li><span>Prazo</span><strong id="tTime">3–4 dias úteis</strong></li>
+            </ul>
+
+            <div class="ticket-total">
+              <span>TOTAL ESTIMADO</span>
+              <strong id="tTotal">R$ 1.100,25</strong>
+            </div>
+
+            <button type="button" class="btn-brutal btn-brutal--yellow btn-brutal--lg btn-brutal--full" id="dWhatsBtn">MANDAR NO WHATSAPP →</button>
+          </aside>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer__inner">
+      <strong>CROMA &amp; TRAMA // LAB</strong>
+      <span>VERSÃO 04 — NEO-BRUTALIST STREETWEAR</span>
+    </div>
+  </footer>
+
+  <!-- Version Switcher -->
+  <nav class="version-switcher" aria-label="Alternar versão de layout">
+    <span>Layout:</span>
+    <a href="../">V1 Editorial</a>
+    <a href="../v2-dark-studio/">V2 Dark</a>
+    <a href="../v3-corporativo/">V3 B2B</a>
+    <a href="./" class="is-current" aria-current="page">V4 Street</a>
+  </nav>
+
+  <div class="toast" id="toast" role="status" hidden></div>
+  <script src="js/main.js" defer></script>
+</body>
+</html>

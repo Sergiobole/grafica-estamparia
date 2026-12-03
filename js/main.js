@@ -293,6 +293,18 @@ function initNavigation() {
       if (e.key === 'Escape' && !mobileMenu.hidden) closeMenu();
     });
   }
+
+  const layoutsDropdown = document.getElementById('layoutsDropdown');
+  if (layoutsDropdown) {
+    document.addEventListener('click', (e) => {
+      if (layoutsDropdown.open && !layoutsDropdown.contains(e.target)) {
+        layoutsDropdown.open = false;
+      }
+    });
+    document.addEventListener('keydown', (e) => {
+      if (e.key === 'Escape' && layoutsDropdown.open) layoutsDropdown.open = false;
+    });
+  }
 }
 
 // ==========================================================================
